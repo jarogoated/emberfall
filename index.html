@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="de"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Emberfall — The Keeper of the Hollow Sun</title>
+<meta name="description" content="Emberfall für Windows herunterladen. Ein kostenloses Dark-Fantasy-Abenteuer in sieben Kapiteln.">
+<link rel="icon" href="media/crest.svg"><link rel="preload" href="media/cinzel.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css"><script src="release.js" defer></script><script src="app.js" defer></script></head>
+<body id="top">
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+<symbol id="win" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M1 4l9-1.3V11H1zm10.5-1.5L23 1v10H11.5zM1 12.5h9v8.8L1 20zm10.5 0H23V23l-11.5-1.5z"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+<symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.5" ry="9.5"/><path d="M3 12h18"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6C8 3 5 4 2 4v15c3 0 6-1 10 2 4-3 7-2 10-2V4c-3 0-6-1-10 2v15"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></symbol>
+</svg>
+<header><div class="wrap bar">
+<a class="brand" href="#top"><img src="media/crest.svg" width="38" height="46" alt="">Emberfall</a>
+<nav><a href="#top" class="active" data-t="overview">Übersicht</a><a href="#gallery" data-t="gallery">Galerie</a><a href="#system" data-t="specs">Systemanforderungen</a></nav>
+<div class="tools"><button id="lang" aria-label="Switch to English"><svg><use href="#globe"/></svg><span>DE</span><i></i></button><button class="outlined" data-guide><svg><use href="#book"/></svg><span data-t="guide">Installation</span></button></div>
+</div></header>
+<main>
+<section class="hero"><div class="wrap"><div class="copy">
+<div class="eyebrow"><span class="line"></span><span data-t="genre">Dark Fantasy · Einzelspieler</span></div>
+<h1>Emberfall</h1>
+<div class="subtitle">The Keeper of the Hollow Sun</div>
+<p class="intro" data-t="intro">Du erwachst ohne Erinnerung. Ein blutiger Brief führt dich durch sieben Gebiete, tief hinab zur verlorenen Schmiede und hinauf zur Burg Harrowkeep.</p>
+<div class="actions"><a class="cta" href="https://github.com/jarogoated/emberfall/releases/download/v0.1.0/Emberfall-0.1.0-x64.msi" download><svg><use href="#win"/></svg><span data-t="get">Kostenlos herunterladen</span><svg><use href="#down"/></svg></a></div>
+<div class="meta"><span>Windows x64</span><b>·</b><span data-size></span><b>·</b><span>v<span data-version></span></span></div>
+</div></div></section>
+<section class="wrap gallery" id="gallery"><div class="heading"><h2 data-t="shots">Spielaufnahmen</h2><div class="rule"></div><div class="arrows"><button class="prev" aria-label="Zurück"><svg><use href="#arrow"/></svg></button><button class="next" aria-label="Weiter"><svg><use href="#arrow"/></svg></button></div></div>
+<div id="rail"></div></section>
+<section class="wrap system" id="system">
+<div class="heading"><h2 data-t="specs">Systemanforderungen</h2><div class="rule"></div></div>
+<div class="cols"><dl>
+<div><dt data-t="os">Betriebssystem</dt><dd>Windows 10 / 11 (x64)</dd></div>
+<div><dt data-t="graphics">Grafik</dt><dd data-t="gpu">WebGL 2 mit Hardwarebeschleunigung</dd></div>
+<div><dt data-t="space">Installationsgröße</dt><dd data-space></dd></div>
+<div><dt data-t="input">Steuerung</dt><dd data-t="keys">Maus und Tastatur</dd></div>
+<div><dt data-t="language">Spielsprache</dt><dd data-t="english">Englisch</dd></div>
+</dl>
+<article><div class="eyebrow">Emberfall <span> / </span> v<span data-version></span></div>
+<h3 data-t="play">Deine Reise beginnt hier</h3>
+<p data-t="description">Kurzer, spielbarer Prototyp mit zwei Enden. Nach der Installation spielst du offline und ohne Konto. Dein Fortschritt wird lokal gespeichert.</p>
+<button class="textlink" data-guide><span data-t="how">So installierst du das Spiel</span><svg><use href="#arrow"/></svg></button>
+</article></div></section>
+</main>
+<footer><div class="wrap"><span>Emberfall</span><a href="credits.txt" data-t="credits">Mitwirkende & Lizenzen</a><a href="#top" data-t="top">Nach oben ↑</a></div></footer>
+<dialog id="viewer"><div class="stage"><button class="close" aria-label="Schließen"><svg><use href="#close"/></svg></button><img id="frame" alt=""><div class="caption"><span id="label"></span><div class="arrows"><button class="prev" aria-label="Zurück"><svg><use href="#arrow"/></svg></button><span id="count"></span><button class="next" aria-label="Weiter"><svg><use href="#arrow"/></svg></button></div></div></div></dialog>
+<dialog id="guide"><button class="close" aria-label="Schließen"><svg><use href="#close"/></svg></button><div class="eyebrow">Emberfall / Windows x64</div>
+<h2 data-t="guide">Installation</h2>
+<ol><li data-t="step1">Lade den Windows-Installer herunter und öffne die MSI-Datei im Downloadordner.</li><li data-t="step2">Wähle im Installationsassistenten den Zielordner und bestätige mit „Install“.</li><li data-t="step3">Starte Emberfall im Startmenü. Wähle „New journey“ und drücke E, um den Brief aufzuheben.</li></ol>
+<p data-t="notice">Der Installer ist nicht digital signiert. Windows kann eine Warnung anzeigen. Du kannst das Spiel unter „Installierte Apps“ entfernen.</p>
+<details><summary data-t="verify">SHA-256-Prüfsumme</summary><code id="digest"></code></details>
+<a class="cta" href="https://github.com/jarogoated/emberfall/releases/download/v0.1.0/Emberfall-0.1.0-x64.msi" download><svg><use href="#win"/></svg><span data-t="get">Kostenlos herunterladen</span><svg><use href="#down"/></svg></a></dialog>
+</body></html>

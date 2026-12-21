@@ -1,0 +1,16 @@
+# Materials
+
+Catalog: [Fundus](https://fundus.fynn.land/), [Poly Haven](https://polyhaven.com/license).
+
+- [snow_floor](https://polyhaven.com/a/snow_floor) — eye-candy.xyz, CC0 1.0
+- [knotted_pine_bark](https://polyhaven.com/a/knotted_pine_bark) — Dimitrios Savva, CC0 1.0
+- [rock_pitted_mossy](https://polyhaven.com/a/rock_pitted_mossy) — Dimitrios Savva, Rico Cilliers, CC0 1.0
+- [volcanic_rock_tiles](https://polyhaven.com/a/volcanic_rock_tiles) — Charlotte Baglioni, CC0 1.0
+- [medieval_blocks_03](https://polyhaven.com/a/medieval_blocks_03) — Rob Tuytel, CC0 1.0
+- [roof_slates_02](https://polyhaven.com/a/roof_slates_02) — Rob Tuytel, CC0 1.0
+- [oak_wood_planks](https://polyhaven.com/a/oak_wood_planks) — Dimitrios Savva, CC0 1.0
+- [mossy_rock](https://polyhaven.com/a/mossy_rock) — Rob Tuytel, CC0 1.0
+- [mossy_cobblestone](https://polyhaven.com/a/mossy_cobblestone) — Sơn Nguyễn, CC0 1.0
+- [forest_ground_04](https://polyhaven.com/a/forest_ground_04) — Rob Tuytel, Rico Cilliers, CC0 1.0
+- [rough_linen](https://polyhaven.com/a/rough_linen) — colormass, Rico Cilliers, CC0 1.0
+Website typeface: Cinzel by the Cinzel Project Authors, SIL OFL 1.1 (media/Cinzel-OFL.txt). Hero artwork generated with OpenAI. Gallery images captured in Emberfall. Game framework: Electron / Chromium and Three.js. License files are included in the installed game.
